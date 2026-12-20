@@ -1,8 +1,8 @@
 class Zar < Formula
   desc "Random-access archiver built on zstd"
   homepage "https://github.com/kevpatt/zar"
-  url "https://github.com/kevpatt/zar/archive/refs/tags/v0.8.2.tar.gz"
-  sha256 "52cf8be62e8691e05bb1faa9742d2e01a4c8f9e940da9731c324aee217c5ebea"
+  url "https://github.com/kevpatt/zar/archive/refs/tags/v0.8.3.tar.gz"
+  sha256 "f8ba350ab8c6cefd90a41d13bf06c1ec6bb03181bb175d50b0cfad419e1138b2"
   license all_of: ["BSD-3-Clause", "CC0-1.0"]
   head "https://github.com/kevpatt/zar.git", branch: "main"
 
